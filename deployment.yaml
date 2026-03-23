@@ -17,3 +17,5 @@ spec:
           image: 961641296773.dkr.ecr.us-east-1.amazonaws.com/my-app:latest
           ports:
             - containerPort: 3000
+          command: ["npm"]
+          args: ["run", "preview", "--", "--host", "0.0.0.0", "--port", "3000"]
